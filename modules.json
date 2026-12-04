@@ -106,7 +106,7 @@
       "category": "contact",
       "id": "t3ct01",
       "desing": {
-        "color": "var(--mx-site-text, #111318)",
+        "color": "var(--mx-site-text, #1b1b1b)",
         "name": {
           "tr": "Bize ulaşın",
           "en": "Contact us",
@@ -374,7 +374,7 @@
       "icon": "format_list_numbered",
       "desing": {
         "img": "klinik-klinik-oda.webp",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "name": {
           "tr": "Muayene, planlı ve sakin",
           "en": "Examination, planned and calm",
@@ -702,7 +702,7 @@
     {
       "name": "Üst Mega — her ekranda açılan kart ızgaralı menü paneli",
       "desing": {
-        "color": "var(--mx-site-text, #111318)",
+        "color": "var(--mx-site-text, #1b1b1b)",
         "logo": "logo.png",
         "height": "84px",
         "background-color": "var(--mx-site-bg, #ffffff)",
@@ -729,7 +729,8 @@
         "vurguBg": "var(--mx-site-primary, #2563eb)",
         "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
         "logoH": "44px",
-        "bgcolor": "var(--mx-site-bg, #ffffff)"
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "logoimg": ""
       },
       "category": "menu",
       "description": "Light gri background navigasyon menüsü. Logo, sayfa linkleri ve 100px yükseklikte modern header tasarımı sunar. 6 farklı projede kullanılır: mobil ajans, üretim, sağlık, medya, inşaat ve profesyonel hizmet firmalarında. Sticky header, hover efektleri ve responsive mobil menü geçişi içerir.",
@@ -753,8 +754,8 @@
     {
       "name": "Alt CTA Paneli — büyük çağrı + yan sütunlar",
       "desing": {
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
-        "color": "var(--mx-site-text, #111318)",
+        "bgcolor": "var(--mx-site-surface-2, #f1f1ee)",
+        "color": "var(--mx-site-text, #1b1b1b)",
         "showlang": true,
         "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
         "minimal_design": true,
@@ -964,7 +965,7 @@
       "name": "Değer Kenar Başlık — yapışkan başlık + üst çizgili metin ızgarası",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "titlecolor": "var(--mx-site-text, #1b1b1b)",
         "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
@@ -1082,7 +1083,7 @@
       "name": "Değer Kenar Başlık — yapışkan başlık + üst çizgili metin ızgarası",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "titlecolor": "var(--mx-site-text, #1b1b1b)",
         "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
@@ -1265,8 +1266,8 @@
       "name": "Zaman Film Şeridi — delikli şerit karelerinde dönemler",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-text, #111318)",
-        "accent": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 55%, var(--mx-site-bg, #ffffff))",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "accent": "var(--mx-site-primary, #2563eb)",
         "cardbg": "var(--mx-site-surface, #ffffff)",
         "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
         "accentText": "var(--mx-site-text, #111318)",
@@ -1409,144 +1410,171 @@
         },
         "yuvarlak": "28px",
         "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
-        "color": "var(--mx-site-text, #111318)"
+        "color": "var(--mx-site-text, #111318)",
+        "cardbg": "var(--mx-site-surface, #ffffff)",
+        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
+        "titlecolor": "var(--mx-site-text, #1b1b1b)",
+        "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
+        "badge": {
+          "tr": "Hekimlerimiz",
+          "en": "Our physicians",
+          "ar": "أطباؤنا"
+        },
+        "title": {
+          "tr": "Uzman hekim kadromuz",
+          "en": "Our specialist team",
+          "ar": "فريقنا من الأطباء المتخصصين"
+        },
+        "description": {
+          "tr": "Hekim bilgileri örnek amaçlıdır (kurgusal); unvan ve uzmanlık alanları gerçek tıp terimleriyle verilmiştir.",
+          "en": "Physician details are fictional samples; titles and specialties use real medical terminology.",
+          "ar": "معلومات الأطباء افتراضية لأغراض العرض؛ والألقاب والتخصصات مذكورة بمصطلحات طبية حقيقية."
+        }
       },
       "data": [
         {
-          "ad": {
+          "name": {
             "tr": "Uzm. Dr. Leyla Arslan",
             "en": "Dr. Leyla Arslan",
             "ar": "د. ليلى أرسلان"
           },
-          "unvan": {
+          "role": {
             "tr": "Dahiliye (İç Hastalıkları) uzmanı",
             "en": "Specialist in Internal Medicine",
             "ar": "أخصائية الطب الباطني"
           },
-          "metin": {
+          "bio": {
             "tr": "Erişkin sağlık değerlendirmesi ve kronik hastalık takibi.",
             "en": "Adult health assessment and follow-up of chronic conditions.",
             "ar": "تقييم صحة البالغين ومتابعة الأمراض المزمنة."
-          }
+          },
+          "img": ""
         },
         {
-          "ad": {
+          "name": {
             "tr": "Uzm. Dr. Emre Yalçın",
             "en": "Dr. Emre Yalcin",
             "ar": "د. إمره يالتشين"
           },
-          "unvan": {
+          "role": {
             "tr": "Kardiyoloji uzmanı",
             "en": "Specialist in Cardiology",
             "ar": "أخصائي أمراض القلب"
           },
-          "metin": {
+          "bio": {
             "tr": "Kalp ritmi, tansiyon ve efor testi değerlendirmeleri.",
             "en": "Heart rhythm, blood pressure and stress-test assessments.",
             "ar": "تقييم نظم القلب وضغط الدم واختبار الجهد."
-          }
+          },
+          "img": ""
         },
         {
-          "ad": {
+          "name": {
             "tr": "Uzm. Dr. Zeynep Karaca",
             "en": "Dr. Zeynep Karaca",
             "ar": "د. زينب قاراجا"
           },
-          "unvan": {
+          "role": {
             "tr": "Çocuk Sağlığı ve Hastalıkları uzmanı",
             "en": "Specialist in Paediatrics",
             "ar": "أخصائية طب الأطفال"
           },
-          "metin": {
+          "bio": {
             "tr": "Bebek ve çocuk muayenesi, büyüme ve aşı takibi.",
             "en": "Baby and child examination, growth and vaccination follow-up.",
             "ar": "فحص الرضّع والأطفال ومتابعة النمو والتطعيمات."
-          }
+          },
+          "img": ""
         },
         {
-          "ad": {
+          "name": {
             "tr": "Uzm. Dr. Selin Öztürk",
             "en": "Dr. Selin Ozturk",
             "ar": "د. سلين أوزتورك"
           },
-          "unvan": {
+          "role": {
             "tr": "Kadın Hastalıkları ve Doğum uzmanı",
             "en": "Specialist in Obstetrics and Gynaecology",
             "ar": "أخصائية أمراض النساء والتوليد"
           },
-          "metin": {
+          "bio": {
             "tr": "Gebelik takibi ve jinekolojik muayene.",
             "en": "Pregnancy follow-up and gynaecological examination.",
             "ar": "متابعة الحمل والفحص النسائي."
-          }
+          },
+          "img": ""
         },
         {
-          "ad": {
+          "name": {
             "tr": "Uzm. Dr. Kerem Aydın",
             "en": "Dr. Kerem Aydin",
             "ar": "د. كريم أيدين"
           },
-          "unvan": {
+          "role": {
             "tr": "Ortopedi ve Travmatoloji uzmanı",
             "en": "Specialist in Orthopaedics and Traumatology",
             "ar": "أخصائي جراحة العظام والإصابات"
           },
-          "metin": {
+          "bio": {
             "tr": "Kas-iskelet şikâyetleri ve spor yaralanmaları.",
             "en": "Musculoskeletal complaints and sports injuries.",
             "ar": "شكاوى الجهاز العضلي الهيكلي وإصابات الرياضة."
-          }
+          },
+          "img": ""
         },
         {
-          "ad": {
+          "name": {
             "tr": "Uzm. Dr. Burak Demir",
             "en": "Dr. Burak Demir",
             "ar": "د. بوراك دمير"
           },
-          "unvan": {
+          "role": {
             "tr": "Göz Hastalıkları uzmanı",
             "en": "Specialist in Ophthalmology",
             "ar": "أخصائي طب العيون"
           },
-          "metin": {
+          "bio": {
             "tr": "Görme muayenesi ve göz dibi değerlendirmesi.",
             "en": "Vision examination and retinal assessment.",
             "ar": "فحص النظر وتقييم قاع العين."
-          }
+          },
+          "img": ""
         },
         {
-          "ad": {
+          "name": {
             "tr": "Uzm. Dr. Ayşe Çelik",
             "en": "Dr. Ayse Celik",
             "ar": "د. عائشة تشيليك"
           },
-          "unvan": {
+          "role": {
             "tr": "Nöroloji uzmanı",
             "en": "Specialist in Neurology",
             "ar": "أخصائية طب الأعصاب"
           },
-          "metin": {
+          "bio": {
             "tr": "Baş ağrısı ve baş dönmesi değerlendirmesi.",
             "en": "Assessment of headache and dizziness.",
             "ar": "تقييم الصداع والدوار."
-          }
+          },
+          "img": ""
         },
         {
-          "ad": {
+          "name": {
             "tr": "Fzt. Mert Koç",
             "en": "Mert Koc, Physiotherapist",
             "ar": "الأخصائي مرت قوج"
           },
-          "unvan": {
+          "role": {
             "tr": "Fizyoterapist",
             "en": "Physiotherapist",
             "ar": "أخصائي العلاج الطبيعي"
           },
-          "metin": {
+          "bio": {
             "tr": "Hekim yönlendirmesiyle egzersiz ve rehabilitasyon programları.",
             "en": "Exercise and rehabilitation programmes on physician referral.",
             "ar": "برامج التمارين والتأهيل بتوجيه من الطبيب."
-          }
+          },
+          "img": ""
         }
       ],
       "category": "team",
@@ -1575,7 +1603,7 @@
       "name": "SSS Çip Filtre — konu çipleriyle tek grup",
       "desing": {
         "max": "900px",
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "linecolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
         "accentText": "var(--mx-site-primary-contrast, #ffffff)",
@@ -2592,7 +2620,7 @@
       "name": "Değer Kenar Başlık — yapışkan başlık + üst çizgili metin ızgarası",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "titlecolor": "var(--mx-site-text, #1b1b1b)",
         "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
@@ -2737,7 +2765,7 @@
       "local": "body",
       "desing": {
         "img": "klinik-bekleme.webp",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "name": {
           "tr": "Dijital erişilebilirlik",
           "en": "Digital accessibility",
@@ -2827,7 +2855,7 @@
       "local": "body",
       "desing": {
         "img": "klinik-muayene-koltugu.webp",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "name": {
           "tr": "Berrak Tıp Merkezi",
           "en": "Berrak Medical Centre",
@@ -3302,8 +3330,8 @@
     {
       "name": "Sayfa Kapak — iri kapak alanı ve üstüne binen başlık kartı",
       "desing": {
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
-        "color": "var(--mx-site-text, #111318)",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "color": "var(--mx-site-text, #1b1b1b)",
         "height": "200",
         "opacity": "0.5",
         "font-size": "32",
